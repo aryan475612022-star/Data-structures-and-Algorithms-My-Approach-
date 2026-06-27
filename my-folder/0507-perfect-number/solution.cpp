@@ -1,19 +1,20 @@
 class Solution {
 public:
     bool checkPerfectNumber(int num) {
-        int i=1;
-        int cnt=0;
-        while(i<=num/2){
+        long long sum=0;
+        long long i=1;
+        if(num==1){
+            return 0;
+        }
+        while(i*i<=num){
             if(num%i==0){
-                cnt=cnt+i;
+                if(num/i!=i && i!=1){
+                    sum+=i+num/i;
+                }
+                else sum+=i;
             }
             i++;
-        
         }
-        if(cnt==num){
-            return 1;
-
-        }
-        else return 0;
+        return (sum==num);
     }
 };
