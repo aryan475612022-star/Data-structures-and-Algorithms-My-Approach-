@@ -46,6 +46,12 @@
 | 17 | ➗ **Mathematics** | GCD, primes, modular arithmetic, combinatorics |
 
 ---
+## 📈 LeetCode Tracker
+
+<!--LC:START-->
+<!--LC:END-->
+
+---
 
 
 ## 🧭 My Approach
