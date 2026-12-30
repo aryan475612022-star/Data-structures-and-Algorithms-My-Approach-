@@ -43,9 +43,10 @@
 | 14 | 💰 **Greedy** | Intervals, scheduling |
 | 15 | 📊 **Segment and Fenwick Trees** | Range queries, point updates |
 | 16 | ⚙️ **Bit Manipulation** | XOR tricks, bitmasks |
+| 17 | ➗ **Mathematics** | GCD, primes, modular arithmetic, combinatorics |
 
 ---
-##  ➗ **Mathematics** | GCD, primes, modular arithmetic, combinatorics |
+
 
 ## 🧭 My Approach
 
