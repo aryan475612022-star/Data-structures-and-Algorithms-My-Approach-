@@ -1,94 +1,60 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=DSA%20%7C%20My%20Approach&fontSize=48&fontColor=ffffff&fontAlignY=36" width="100%" alt="DSA: My Approach"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b1113,50:c2410c,100:f59e0b&height=220&section=header&text=%E2%9A%94%20The%20DSA%20Campaign%20%E2%9A%94&fontSize=46&fontColor=fff7e6&fontAlignY=36&desc=One%20fort%20at%20a%20time&descSize=18&descAlignY=56" width="100%" alt="The DSA Campaign: one fort at a time"/>
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Focus](https://img.shields.io/badge/Focus-Patterns-8957e5?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-In_Progress-2ea043?style=for-the-badge)
+![Weapon](https://img.shields.io/badge/WEAPON-C++-7b1113?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Code](https://img.shields.io/badge/CODE-Patterns_over_memory-c2410c?style=for-the-badge)
+![Campaign](https://img.shields.io/badge/CAMPAIGN-Ongoing-d97706?style=for-the-badge)
 
-**Pattern-based DSA solutions in C++ (mostly :))**<br>
-*Understand why it works, don't just memorise it.*
+### 🛡️ *Understand the battlefield before drawing the sword.* 🛡️
 
 </div>
 
 ---
 
-## 🧱 Foundations
+## 🗺️ Campaign Map
 
-| # | Topic | Key ideas |
-|:-:|-------|-----------|
-| 01 | 📦 **Arrays** | Traversal, in-place updates, sorting |
-| 02 | #️⃣ **Hashing** | Frequency maps, sets |
-| 03 | 🔤 **Strings** | Palindromes, anagrams, matching |
-| 04 | 🎯 **Array Patterns** | Two pointers, sliding window, prefix sum, Kadane, binary search |
-| 05 | 🔗 **Linked Lists** | Reversal, fast and slow pointers |
-| 06 | 📚 **Stacks and Queues** | Monotonic stack, deque |
-| 07 | 🔁 **Recursion and Backtracking** | Subsets, permutations, pruning |
+```mermaid
+flowchart LR
+  A[🏕️ Foundations] --> B[🏰 Patterns] --> C[🌳 Trees and Graphs] --> D[👑 DP and Advanced]
+  classDef fort fill:#7b1113,stroke:#f59e0b,color:#fff7e6,stroke-width:2px
+  class A,B,C,D fort
+```
 
-## 🌳 Trees and Graphs
+## 🏕️ The Training Grounds
 
-| # | Topic | Key ideas |
-|:-:|-------|-----------|
-| 08 | 🌲 **Trees** | DFS, BFS, traversals |
-| 09 | 🔍 **Binary Search Trees** | Search, insert, inorder property |
-| 10 | ⛰️ **Heaps** | Top K, priority queue |
-| 11 | 🕸️ **Graphs** | BFS, DFS, shortest path, DSU, topological sort |
-| 12 | 🔠 **Tries** | Prefix search |
+| Fort | Topics |
+|:-:|---|
+| 🗡️ I | Arrays, Hashing, Strings |
+| 🏹 II | Two Pointers, Sliding Window, Prefix Sum, Binary Search |
+| ⛓️ III | Linked Lists, Stacks, Queues |
+| 🌀 IV | Recursion and Backtracking |
 
-## 🚀 Advanced
+## 🏰 The Great Forts
 
-| # | Topic | Key ideas |
-|:-:|-------|-----------|
-| 13 | 🧠 **Dynamic Programming** | Memoisation, tabulation, knapsack, LIS |
-| 14 | 💰 **Greedy** | Intervals, scheduling |
-| 15 | 📊 **Segment and Fenwick Trees** | Range queries, point updates |
-| 16 | ⚙️ **Bit Manipulation** | XOR tricks, bitmasks |
-| 17 | ➗ **Mathematics** | GCD, primes, modular arithmetic, combinatorics |
+| Fort | Topics |
+|:-:|---|
+| 🌳 V | Trees, BST, Tries, Heaps |
+| 🕸️ VI | Graphs |
+| 🐘 VII | Dynamic Programming, Greedy |
+| 👑 VIII | Segment and Fenwick Trees, Bit Manipulation, Mathematics |
 
 ---
-## 📈 LeetCode Tracker
+
+## 📜 Victory Scroll (LeetCode)
 
 <!--LC:START-->
-**All:** 36 · **Easy:** 22 · **Medium:** 14 · **Hard:** 0
-
-| Topic | Solved |
-|---|:-:|
-| Array | 14 |
-| Hash Table | 4 |
-| String | 2 |
-| Two Pointers | 11 |
-| Sliding Window | 1 |
-| Prefix Sum | 0 |
-| Binary Search | 3 |
-| Linked List | 0 |
-| Stack | 0 |
-| Queue | 0 |
-| Recursion | 5 |
-| Backtracking | 0 |
-| Tree | 0 |
-| Binary Search Tree | 0 |
-| Heap (Priority Queue) | 0 |
-| Graph | 0 |
-| Trie | 0 |
-| Dynamic Programming | 1 |
-| Greedy | 1 |
-| Segment Tree | 0 |
-| Binary Indexed Tree | 0 |
-| Bit Manipulation | 3 |
-| Math | 26 |
 <!--LC:END-->
 
 ---
 
+## ⚔️ Battle Code
 
-## 🧭 My Approach
-
-**Read constraints** → **Brute force** → **Find the pattern** → **Optimise** → **Note complexity**
+> 🔍 **Scout** the constraints → 🪓 **Strike** with brute force → 🧠 **Strategise** the pattern → 🏆 **Conquer** with the optimal solution
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f59e0b,50:c2410c,100:7b1113&height=110&section=footer" width="100%" alt=""/>
 
 **Aryan · IIT Kharagpur**
 
-</div>
