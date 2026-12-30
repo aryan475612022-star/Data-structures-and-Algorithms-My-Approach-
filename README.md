@@ -45,6 +45,7 @@
 | 16 | ⚙️ **Bit Manipulation** | XOR tricks, bitmasks |
 
 ---
+##  ➗ **Mathematics** | GCD, primes, modular arithmetic, combinatorics |
 
 ## 🧭 My Approach
 
