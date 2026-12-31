@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b1113,50:c2410c,100:f59e0b&height=220&section=header&text=%E2%9A%94%20The%20DSA%20Campaign%20%E2%9A%94&fontSize=46&fontColor=fff7e6&fontAlignY=36&desc=One%20fort%20at%20a%20time&descSize=18&descAlignY=56" width="100%" alt="The DSA Campaign: one fort at a time"/>
+<img src="battle.jpg" width="75%" alt="The DSA Campaign: painting of a Rajput battle with a warrior on horseback facing a war elephant">
+
 
 ![Weapon](https://img.shields.io/badge/WEAPON-C++-7b1113?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Code](https://img.shields.io/badge/CODE-Patterns_over_memory-c2410c?style=for-the-badge)
