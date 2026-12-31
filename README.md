@@ -1,88 +1,74 @@
 <div align="center">
 
-<img src="battle.jpg" width="75%" alt="The DSA Campaign: painting of a Rajput battle with a warrior on horseback facing a war elephant">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f6feb&height=120&text=Data%20Structures%20and%20Algorithms&fontSize=32&fontColor=ffffff" width="100%" alt="Data Structures and Algorithms"/>
 
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Approach](https://img.shields.io/badge/Approach-Pattern_based-1f6feb?style=flat-square)
+![Status](https://img.shields.io/badge/Status-In_progress-2ea043?style=flat-square)
 
-![Weapon](https://img.shields.io/badge/WEAPON-C++-7b1113?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Code](https://img.shields.io/badge/CODE-Patterns_over_memory-c2410c?style=for-the-badge)
-![Campaign](https://img.shields.io/badge/CAMPAIGN-Ongoing-d97706?style=for-the-badge)
-
-### 🛡️ *Understand the battlefield before drawing the sword.* 🛡️
+*Understand why a solution works, don't just memorise it.*
 
 </div>
 
 ---
 
-## 🗺️ Campaign Map
+## 🧭 Roadmap
 
 ```mermaid
 flowchart LR
-  A[🏕️ Foundations] --> B[🏰 Patterns] --> C[🌳 Trees and Graphs] --> D[👑 DP and Advanced]
-  classDef fort fill:#7b1113,stroke:#f59e0b,color:#fff7e6,stroke-width:2px
-  class A,B,C,D fort
+  A[Foundations] --> B[Core patterns] --> C[Trees and graphs] --> D[DP and advanced]
 ```
 
-## 🏕️ The Training Grounds
+## 📚 Topics
 
-| Fort | Topics |
-|:-:|---|
-| 🗡️ I | Arrays, Hashing, Strings |
-| 🏹 II | Two Pointers, Sliding Window, Prefix Sum, Binary Search |
-| ⛓️ III | Linked Lists, Stacks, Queues |
-| 🌀 IV | Recursion and Backtracking |
+| Stage | Topics |
+|---|---|
+| Foundations | Arrays, Hashing, Strings, Mathematics |
+| Core patterns | Two Pointers, Sliding Window, Prefix Sum, Binary Search, Linked Lists, Stacks, Queues, Recursion and Backtracking |
+| Trees and graphs | Trees, BST, Heaps, Tries, Graphs |
+| DP and advanced | Dynamic Programming, Greedy, Segment and Fenwick Trees, Bit Manipulation |
 
-## 🏰 The Great Forts
-
-| Fort | Topics |
-|:-:|---|
-| 🌳 V | Trees, BST, Tries, Heaps |
-| 🕸️ VI | Graphs |
-| 🐘 VII | Dynamic Programming, Greedy |
-| 👑 VIII | Segment and Fenwick Trees, Bit Manipulation, Mathematics |
-
----
-
-## 📜 Victory Scroll (LeetCode)
+## 📈 LeetCode Progress
 
 <!--LC:START-->
 **All:** 36 · **Easy:** 22 · **Medium:** 14 · **Hard:** 0
 
 | Topic | Solved |
 |---|:-:|
+| Math | 26 |
 | Array | 14 |
-| Hash Table | 4 |
-| String | 2 |
 | Two Pointers | 11 |
-| Sliding Window | 1 |
-| Prefix Sum | 0 |
+| Recursion | 5 |
+| Hash Table | 4 |
 | Binary Search | 3 |
+| Bit Manipulation | 3 |
+| String | 2 |
+| Sliding Window | 1 |
+| Dynamic Programming | 1 |
+| Greedy | 1 |
+| Prefix Sum | 0 |
 | Linked List | 0 |
 | Stack | 0 |
 | Queue | 0 |
-| Recursion | 5 |
 | Backtracking | 0 |
 | Tree | 0 |
 | Binary Search Tree | 0 |
 | Heap (Priority Queue) | 0 |
 | Graph | 0 |
 | Trie | 0 |
-| Dynamic Programming | 1 |
-| Greedy | 1 |
 | Segment Tree | 0 |
 | Binary Indexed Tree | 0 |
-| Bit Manipulation | 3 |
-| Math | 26 |
+| Segment Tree | 0 |
 <!--LC:END-->
 
 ---
 
-## ⚔️ Battle Code
+## ⚙️ Problem-Solving Process
 
-> 🔍 **Scout** the constraints → 🪓 **Strike** with brute force → 🧠 **Strategise** the pattern → 🏆 **Conquer** with the optimal solution
+**Read constraints** → **Brute force** → **Identify pattern** → **Optimise** → **Analyse complexity**
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f59e0b,50:c2410c,100:7b1113&height=110&section=footer" width="100%" alt=""/>
-
 **Aryan · IIT Kharagpur**
 
+</div>
