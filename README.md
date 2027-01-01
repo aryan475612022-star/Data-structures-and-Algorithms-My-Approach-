@@ -35,30 +35,29 @@ flowchart LR
 
 | Topic | Solved |
 |---|:-:|
-| Math | 26 |
 | Array | 14 |
-| Two Pointers | 11 |
-| Recursion | 5 |
 | Hash Table | 4 |
-| Binary Search | 3 |
-| Bit Manipulation | 3 |
 | String | 2 |
+| Two Pointers | 11 |
 | Sliding Window | 1 |
-| Dynamic Programming | 1 |
-| Greedy | 1 |
 | Prefix Sum | 0 |
+| Binary Search | 3 |
 | Linked List | 0 |
 | Stack | 0 |
 | Queue | 0 |
+| Recursion | 5 |
 | Backtracking | 0 |
 | Tree | 0 |
 | Binary Search Tree | 0 |
 | Heap (Priority Queue) | 0 |
 | Graph | 0 |
 | Trie | 0 |
+| Dynamic Programming | 1 |
+| Greedy | 1 |
 | Segment Tree | 0 |
 | Binary Indexed Tree | 0 |
-| Segment Tree | 0 |
+| Bit Manipulation | 3 |
+| Math | 26 |
 <!--LC:END-->
 
 ---
